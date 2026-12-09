@@ -91,11 +91,11 @@ function M.get(c, opts)
   end
 
   if p.mini then
-    groups.MiniStatuslineModeNormal = { fg = c.bg, bg = c.green, bold = true }
-    groups.MiniStatuslineModeInsert = { fg = c.bg, bg = c.blue, bold = true }
-    groups.MiniStatuslineModeVisual = { fg = c.bg, bg = c.violet, bold = true }
+    groups.MiniStatuslineModeNormal = { fg = c.on_accent, bg = c.accent, bold = true }
+    groups.MiniStatuslineModeInsert = { fg = c.bg, bg = c.func, bold = true }
+    groups.MiniStatuslineModeVisual = { fg = c.bg, bg = c.string, bold = true }
     groups.MiniStatuslineModeReplace = { fg = c.bg, bg = c.red, bold = true }
-    groups.MiniStatuslineModeCommand = { fg = c.bg, bg = c.yellow, bold = true }
+    groups.MiniStatuslineModeCommand = { fg = c.bg, bg = c.number, bold = true }
     groups.MiniIndentscopeSymbol = { fg = c.subtle }
     groups.MiniJump = { link = 'IncSearch' }
     groups.MiniStarterHeader = { fg = c.accent }

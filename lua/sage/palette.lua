@@ -9,9 +9,9 @@ local base = {
   sage_light = '#edf2ed',
 }
 
--- Light text hues are mostly sage-light's bright ANSI slots, which are its
--- darker ones. Green and violet use the normal slots so keywords and strings
--- don't read as black.
+-- Syntax is forest mono: greens for structure, one sky blue for calls. Light
+-- mode lifts each hue to the lightest shade that still reads at about 4.6:1
+-- and eases plain text off black, so the hues stand apart from it.
 local variants = {
   dark = {
     background = 'dark',
@@ -35,6 +35,12 @@ local variants = {
     blue = '#72a9ef',
     violet = '#b68ef0',
     teal = '#71c0b3',
+    keyword = '#a7b8b0',
+    func = '#9cc3dc',
+    string = '#9cc4a0',
+    type = '#7fb3a6',
+    number = '#d8d3a0',
+    comment = '#86998f',
     terminal = {
       background = '#151c18',
       foreground = '#f3f3f3',
@@ -67,7 +73,7 @@ local variants = {
     bg_statusline = '#d9e0d9',
     bg_chrome = '#e3e9e3',
     border = '#cfd8cf',
-    fg = '#09100c',
+    fg = '#2a3630',
     muted = '#707472',
     subtle = '#9d9f9e',
     accent = '#334d3e',
@@ -80,9 +86,15 @@ local variants = {
     blue = '#2c4a89',
     violet = '#8a5cc9',
     teal = '#2c5f5a',
+    keyword = '#49755b',
+    func = '#2f70a4',
+    string = '#42784b',
+    type = '#3c747d',
+    number = '#7a6f2a',
+    comment = '#66786d',
     terminal = {
       background = '#edf2ed',
-      foreground = '#09100c',
+      foreground = '#2a3630',
       cursor = '#334d3e',
       selection = '#d3dcd3',
       color0 = '#292f2c',

@@ -3,7 +3,8 @@
 INTRODUCTION                                                    *sage*
 
 sage.nvim is a Neovim colorscheme built on soft sage greens, with dark and
-light variants and one clear hue per token class.
+light variants. Syntax stays in the green family, with one sky blue for
+function calls.
 
 USAGE                                                           *sage-usage*
 
@@ -22,7 +23,7 @@ LUA SETUP                                                       *sage-setup*
   sage.setup({
     transparent = false,
     styles = {
-      comments = {},
+      comments = { italic = true },
       keywords = { bold = true },
       functions = {},
       strings = {},

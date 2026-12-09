@@ -1,9 +1,9 @@
 return {
-  foreground = '#09100c',
+  foreground = '#2a3630',
   background = '#edf2ed',
   cursor_bg = '#334d3e',
   cursor_fg = '#edf2ed',
-  selection_fg = '#09100c',
+  selection_fg = '#2a3630',
   selection_bg = '#d3dcd3',
 
   ansi = {

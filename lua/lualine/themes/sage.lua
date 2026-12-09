@@ -5,17 +5,17 @@ local idle = { fg = c.muted, bg = c.bg_chrome }
 
 local function mode(color)
   return {
-    a = { fg = c.bg, bg = color, gui = 'bold' },
+    a = { fg = color == c.accent and c.on_accent or c.bg, bg = color, gui = 'bold' },
     b = bar,
     c = bar,
   }
 end
 
 return {
-  normal = mode(c.green),
-  insert = mode(c.blue),
-  visual = mode(c.violet),
+  normal = mode(c.accent),
+  insert = mode(c.func),
+  visual = mode(c.string),
   replace = mode(c.red),
-  command = mode(c.yellow),
+  command = mode(c.number),
   inactive = { a = idle, b = idle, c = idle },
 }

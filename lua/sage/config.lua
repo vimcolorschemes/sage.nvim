@@ -3,7 +3,7 @@ local M = {}
 M.defaults = {
   transparent = false,
   styles = {
-    comments = {},
+    comments = { italic = true },
     keywords = { bold = true },
     functions = {},
     strings = {},

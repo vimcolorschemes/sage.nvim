@@ -15,7 +15,7 @@ palette = 13=#5a3a87
 palette = 14=#2c5f5a
 palette = 15=#868a88
 background = #edf2ed
-foreground = #09100c
+foreground = #2a3630
 cursor-color = #334d3e
 selection-background = #d3dcd3
-selection-foreground = #09100c
+selection-foreground = #2a3630

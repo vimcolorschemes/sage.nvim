@@ -106,15 +106,15 @@
   </dict>
   <key>Foreground Color</key>
   <dict>
-    <key>Blue Component</key><real>0.047059</real>
-    <key>Green Component</key><real>0.062745</real>
-    <key>Red Component</key><real>0.035294</real>
+    <key>Blue Component</key><real>0.188235</real>
+    <key>Green Component</key><real>0.211765</real>
+    <key>Red Component</key><real>0.164706</real>
   </dict>
   <key>Bold Color</key>
   <dict>
-    <key>Blue Component</key><real>0.047059</real>
-    <key>Green Component</key><real>0.062745</real>
-    <key>Red Component</key><real>0.035294</real>
+    <key>Blue Component</key><real>0.188235</real>
+    <key>Green Component</key><real>0.211765</real>
+    <key>Red Component</key><real>0.164706</real>
   </dict>
   <key>Cursor Color</key>
   <dict>
@@ -136,9 +136,9 @@
   </dict>
   <key>Selected Text Color</key>
   <dict>
-    <key>Blue Component</key><real>0.047059</real>
-    <key>Green Component</key><real>0.062745</real>
-    <key>Red Component</key><real>0.035294</real>
+    <key>Blue Component</key><real>0.188235</real>
+    <key>Green Component</key><real>0.211765</real>
+    <key>Red Component</key><real>0.164706</real>
   </dict>
 </dict>
 </plist>

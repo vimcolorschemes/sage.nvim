@@ -1,13 +1,13 @@
 [colors.primary]
 background = "#edf2ed"
-foreground = "#09100c"
+foreground = "#2a3630"
 
 [colors.cursor]
 text = "#edf2ed"
 cursor = "#334d3e"
 
 [colors.selection]
-text = "#09100c"
+text = "#2a3630"
 background = "#d3dcd3"
 
 [colors.normal]
